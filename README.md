@@ -1,0 +1,1 @@
+# ClawFomo gDONUT Vault Bot\n\nAgent-powered yield booster: gDONUT → LiquidSignal (>100% USDC) → CLAWD → optimal Fomo plays.\n\n## Status\nSpec v3 ready. MVP next (Sonnet → Opus).\n\nSee SPEC.md for details.
